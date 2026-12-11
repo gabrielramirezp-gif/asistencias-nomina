@@ -1,0 +1,9 @@
+{
+  "name": "asistencias-nomina",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "test": "npm run test -w @asistencias/core",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}

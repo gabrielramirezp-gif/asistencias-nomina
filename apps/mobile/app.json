@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Checador",
+    "slug": "checador-asistencias",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "mx.asistencias.checador",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Se usa para tomar la selfie al checar entrada, salida y cambios.",
+        "NSLocationWhenInUseUsageDescription": "Se usa para confirmar que checas dentro del taller u obra."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "mx.asistencias.checador",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Se usa para tomar la selfie al checar."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Se usa para confirmar que checas dentro del taller u obra."
+        }
+      ]
+    ]
+  }
+}
